@@ -1,0 +1,5 @@
+# Keep Java as the primary detected language
+*.svg linguist-detectable=false
+*.svg linguist-vendored=true
+*.vpp linguist-detectable=false
+*.vpp linguist-vendored=true

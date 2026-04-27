@@ -1,0 +1,39 @@
+# Java compiled output
+*.class
+*.jar
+*.war
+out/
+target/
+build/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# macOS
+.DS_Store
+__MACOSX/
+._*
+
+# Visual Paradigm backups
+*.bak_*
+*.vpp.bak*
+*.vpp.lck
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+*.swp
+
+# Temp
+*.tmp
+*.log
